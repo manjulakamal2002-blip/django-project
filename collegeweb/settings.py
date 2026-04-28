@@ -88,18 +88,17 @@ WSGI_APPLICATION = 'collegeweb.wsgi.application'
 
 # Database
 # https://docs.djangoproject.com/en/5.1/ref/settings/#databases
-
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.postgresql',
-        'NAME': env('DATABASE_NAME', default='collegeweb'), 
-        'USER': env('DATABASE_USER', default='postgres'),        
-        'PASSWORD': env('DATABASE_PASSWORD', default='7561'),    
-        'HOST': env('DATABASE_HOST', default='localhost'),        
-        'DISABLE_SERVER_SIDE_CURSORS': True,
-        'PORT': env('DATABASE_PORT', default=5433),             
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
+
+
+
+
+
 
 # Password validation
 # https://docs.djangoproject.com/en/5.1/ref/settings/#auth-password-validators
