@@ -107,3 +107,4 @@ A Django-based web application designed for managing various college functionali
 
     Access the application at `http://127.0.0.1:8000/`.
    
+"# django-project" 
